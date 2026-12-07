@@ -1,0 +1,5 @@
+tensorflow>=2.15,<2.23
+numpy
+opencv-python
+scikit-learn
+streamlit
