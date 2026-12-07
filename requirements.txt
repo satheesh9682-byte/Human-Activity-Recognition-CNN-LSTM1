@@ -1,0 +1,6 @@
+fastapi
+python-multipart
+tensorflow
+numpy
+opencv-python-headless
+scikit-learn
