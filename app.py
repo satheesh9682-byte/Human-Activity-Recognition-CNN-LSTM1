@@ -6,8 +6,6 @@ from pathlib import Path
 from fastapi import FastAPI, UploadFile, File, HTTPException
 from fastapi.middleware.cors import CORSMiddleware
 
-from predict import predict_video
-
 app = FastAPI(
     title="Human Activity Recognition API",
     version="1.0"
@@ -41,6 +39,8 @@ async def predict(file: UploadFile = File(...)):
     temp_path = None
 
     try:
+        from predict import predict_video
+
         with tempfile.NamedTemporaryFile(
             delete=False, suffix=suffix
         ) as temp:
