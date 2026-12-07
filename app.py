@@ -46,10 +46,9 @@ async def predict(file: UploadFile = File(...)):
             while chunk := await file.read(1024 * 1024):
                 temp.write(chunk)
 
+        
         from predict import predict_video
-
         result = predict_video(temp_path)
-
         return {
             "status": "success",
             "activity": result["activity"],
